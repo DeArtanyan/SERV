@@ -1,0 +1,7 @@
+.idea
+/vendor/
+composer.lock
+bitnami.css
+favicon.ico
+/webalizer/
+/xampp/
